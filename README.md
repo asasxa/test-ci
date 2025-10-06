@@ -1,0 +1,1 @@
+![Tests](https://github.com/asasxa/test-ci/actions/workflows/test.yml/badge.svg)
