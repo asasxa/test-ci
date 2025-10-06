@@ -1,4 +1,4 @@
-import { sortHeroes } from '../src/sortHeroes.js';
+import { sortHeroes } from '../sortHeroes.js';
 
 test('should sort heroes by health in descending order', () => {
   const input = [

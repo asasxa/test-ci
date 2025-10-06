@@ -1,4 +1,4 @@
-import { getHealthStatus } from '../src/health.js';
+import { getHealthStatus } from '../health.js';
 
 test('should return "healthy" when health > 50', () => {
   const character = { name: 'Маг', health: 90 };

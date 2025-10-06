@@ -1,7 +1,11 @@
-import { getLevel } from '../src/level.js';
-import fetchData from '../src/http.js';
+import { jest, test, expect } from '@jest/globals';
 
-jest.mock('../src/http.js');
+jest.unstable_mockModule('../http.js', () => ({
+  default: jest.fn(),
+}));
+
+const { getLevel } = await import('../level.js');
+const { default: fetchData } = await import('../http.js');
 
 test('should return level message when status is ok', () => {
   fetchData.mockReturnValue({ status: 'ok', level: 10 });
