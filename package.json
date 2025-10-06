@@ -1,0 +1,29 @@
+{
+  "name": "test-ci",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asasxa/test-ci.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/asasxa/test-ci/issues"
+  },
+  "homepage": "https://github.com/asasxa/test-ci#readme",
+  "description": "",
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "core-js": "^3.45.1"
+  }
+}
